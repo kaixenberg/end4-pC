@@ -158,6 +158,14 @@ ContentPage {
         }
 
         ContentSection {
+            icon: "open_in_new"
+            shape: MaterialShape.Shape.Cookie6Sided
+            title: Translation.tr("Default Apps")
+
+            DefaultApps {}
+        }
+
+        ContentSection {
             icon: "nest_clock_farsight_analog"
             shape: MaterialShape.Shape.Bun
             title: Translation.tr("Time")
